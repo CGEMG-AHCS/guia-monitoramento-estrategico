@@ -38,6 +38,12 @@ Nesse contexto, busca:
 
 <br>
 
+**Guia de Boas-Vindas**
+
+🌐 [Acesso ao Guia](https://cgemg-ahcs.github.io/guia-de-boas-vindas/)
+
+<br>
+
 **Identificação das Controladorias Setoriais e Seccionais**
 
 📊 [Painel Cset/Csec](https://app.powerbi.com/view?r=eyJrIjoiZjQxNDEzZTEtOTI5MS00YWM2LWFiNjctNjk4MTlmZDYwZDQ5IiwidCI6ImU1ZDNhZTdjLTliMzgtNDhkZS1hMDg3LWY2NzM0YTI4NzU3NCJ9)
