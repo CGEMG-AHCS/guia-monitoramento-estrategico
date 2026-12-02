@@ -34,7 +34,7 @@ Nesse contexto, busca:
 
 **Pasta do Monitoramento 2026**
 
-📁 [Pasta do Monitoramento 2026](https://cecad365.sharepoint.com/:x:/r/sites/HarmonizaoCGE/Documentos%20Compartilhados/General/1%20-%20Coordenar%20Planejamento%20Anual%20Cset-Csec/Paci%202026/Consolida%C3%A7%C3%A3o%20do%20Paci%202026/01%20Consolida%C3%A7%C3%A3o%20Paci%202026_painel_guia.xlsx?d=w229d912e015f41be9990878bdde8f7d5&csf=1&web=1&e=JOvMlR)
+📁 [Pasta do Monitoramento 2026](https://cecad365.sharepoint.com/:f:/r/sites/HarmonizaoCGE/Documentos%20Compartilhados/General/2%20-%20Monitorar%20Atividades%20Cset-Csec%20Execu%C3%A7%C3%A3o%20PACI/Monitoramento%202026?d=w5513f528ae07437fb26d10524349b012&csf=1&web=1&e=nPGZgi)
 
 
 <br>
